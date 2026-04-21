@@ -1,0 +1,21 @@
+# Ignore real datasets
+data.csv
+*.xlsx
+
+# Ignore generated certificates
+output/
+certificates/
+JAM certificates/
+
+# Ignore environment files
+.env
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+template.png
