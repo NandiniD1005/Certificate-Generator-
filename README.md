@@ -82,6 +82,6 @@ For new event:
 2. Change event name
 3. Run script
 
-Done ✅
+Done 
 
 ---
